@@ -1,7 +1,3 @@
-git checkout -b feat/step-1-skeleton
-mkdir -p .github/workflows \
-  app/src/main/java/com/q1w/hydropet/ui/theme \
-  app/src/main/res/values \
-  app/src/main/res/mipmap-anydpi-v26 \
-  app/src/main/res/drawable \
-  gradle/wrapper
+git add .
+git commit -m "feat: add HydroPet step 1 skeleton and CI workflow"
+git push -u origin feat/step-1-skeleton
