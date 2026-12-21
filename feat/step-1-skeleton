@@ -1,3 +1,0 @@
-git add .
-git commit -m "feat: add HydroPet step 1 skeleton and CI workflow"
-git push -u origin feat/step-1-skeleton
